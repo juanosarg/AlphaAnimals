@@ -22,7 +22,7 @@ namespace AlphaBehavioursAndEvents
                 return null;
             }
 
-            Building quarry = (Building) QuarriesInMap(pawn).RandomElement();
+            Building quarry = (Building) QuarriesInMap(pawn).RandomElementWithFallback();
 
             if (quarry == null || quarry.IsForbidden(pawn))
             {
