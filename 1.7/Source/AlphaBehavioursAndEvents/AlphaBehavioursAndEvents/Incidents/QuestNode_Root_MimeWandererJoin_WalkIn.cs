@@ -22,7 +22,9 @@ namespace AlphaBehavioursAndEvents
 			}, null, null, null, false, null, null, false, null, null, null, false, QuestPart.SignalListenMode.OngoingOnly);
 		}
 
-		public override Pawn GeneratePawn()
+        public override Pawn GeneratePawn_NewTemp(Map map) => GeneratePawn();
+
+        public override Pawn GeneratePawn()
 		{
 			Slate slate = QuestGen.slate;
 			Gender? fixedGender = null;
@@ -59,7 +61,8 @@ namespace AlphaBehavioursAndEvents
 			}, null, QuestPart.SignalListenMode.OngoingOnly);
 		}
 
-		public override void SendLetter(Quest quest, Pawn pawn)
+        
+        public override void SendLetter(Quest quest, Pawn pawn)
 		{
 			TaggedString label = "LetterLabelWandererJoins".Translate(pawn.Named("PAWN")).AdjustedFor(pawn, "PAWN", true);
 			TaggedString text = "LetterWandererJoins".Translate(pawn.Named("PAWN")).AdjustedFor(pawn, "PAWN", true);
@@ -90,6 +93,11 @@ namespace AlphaBehavioursAndEvents
 				}
 			}
 		}
+
+        protected override bool TestRunInt(Slate slate)
+        {
+            return AlphaAnimalsEvents_Mod.settings.flagMime && base.TestRunInt(slate);
+        }
 
 		private const int TimeoutTicks = 60000;
 

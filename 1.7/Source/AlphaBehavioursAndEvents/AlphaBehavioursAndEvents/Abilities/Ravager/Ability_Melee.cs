@@ -126,7 +126,7 @@ namespace AlphaBehavioursAndEvents
                                     }
                                     else
                                     {
-                                        targetpawn.TakeDamage(new DamageInfo(extension.damageDef, extension.damage, extension.armourPen, -1, targetpawn, bps.RandomElement(), pawn.equipment.Primary.def));
+                                        targetpawn.TakeDamage(new DamageInfo(extension.damageDef, extension.damage, extension.armourPen, -1, pawn, bps.RandomElement(), pawn.equipment.Primary.def));
                                     }
                                 }
 
