@@ -10,8 +10,11 @@
 			<MarketValue>200</MarketValue>
 			<FilthRate>4</FilthRate>
 			<Wildness>0.4</Wildness>
+			<MaxFlightTime>30</MaxFlightTime>
+			<FlightCooldown>10</FlightCooldown>
 		</statBases>
 		<race>
+			<canFishForFood>true</canFishForFood>
 			<deathAction>
 				<workerClass>AlphaBehavioursAndEvents.DeathActionWorker_ExplodeAndSpawnEggs</workerClass>
 			</deathAction>
@@ -28,7 +31,6 @@
 				<AridShrubland>0.05</AridShrubland>
 				<Glowforest MayRequire="Ludeon.RimWorld.Odyssey">0.001</Glowforest>
 				<Grasslands MayRequire="Ludeon.RimWorld.Odyssey">0.001</Grasslands>
-				
 			</wildBiomes>
 			<herdAnimal>true</herdAnimal>
 			<predator>false</predator>
@@ -36,7 +38,7 @@
 			<baseBodySize>0.6</baseBodySize>
 			<baseHealthScale>0.6</baseHealthScale>
 			<baseHungerRate>0.28</baseHungerRate>
-			<foodType>VegetarianRoughAnimal</foodType>
+			<foodType>OmnivoreRoughAnimal</foodType>
 			<canBePredatorPrey>false</canBePredatorPrey>
 			<hasGenders>false</hasGenders>
 			<manhunterOnDamageChance>0</manhunterOnDamageChance>
@@ -46,6 +48,13 @@
 			<useMeatFrom>Cassowary</useMeatFrom>
 			<leatherDef>Leather_Bird</leatherDef>
 			<lifeExpectancy>9</lifeExpectancy>
+			<soundEating>Bird_Eat</soundEating>
+			<flightStartChanceOnJobStart>0.025</flightStartChanceOnJobStart>
+			<canFlyIntoMap>true</canFlyIntoMap>
+			<canLeaveMapFlying>true</canLeaveMapFlying>
+			<leaveMapOnFleeChance>0.8</leaveMapOnFleeChance>
+			<waterSeeker>true</waterSeeker>
+			<waterCellCost>1</waterCellCost>
 			<lifeStageAges>
 				<li>
 					<def>AnimalBabyTiny</def>
@@ -145,6 +154,12 @@
 			<min>2</min>
 			<max>3</max>
 		</wildGroupSize>
+		<flyingAnimationFramePathPrefix>Things/Pawn/Animal/AA_FlamingoPhoenix/AA_FlamingoPhoenix_Flying_</flyingAnimationFramePathPrefix>
+		<flyingAnimationFrameCount>8</flyingAnimationFrameCount>
+		<flyingAnimationTicksPerFrame>2</flyingAnimationTicksPerFrame>
+		<flyingAnimationDrawSize>1</flyingAnimationDrawSize>
+		<flyingAnimationDrawSizeIsMultiplier>false</flyingAnimationDrawSizeIsMultiplier>
+		<flyingAnimationInheritColors>false</flyingAnimationInheritColors>
 		<lifeStages>
 			<li>
 				<label>flamingo phoenix chick</label>
