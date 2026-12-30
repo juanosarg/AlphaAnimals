@@ -73,7 +73,7 @@
 				<li MayRequire="Ludeon.RimWorld.Odyssey">Plant_TreeArchean</li>
 			</willNeverEat>
 			<roamMtbDays>5</roamMtbDays>
-			<trainability>Intermediate</trainability>
+			<trainability>None</trainability>
 			<lifeExpectancy>10</lifeExpectancy>
 			<lifeStageAges>
 				<li>
